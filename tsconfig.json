@@ -1,9 +1,18 @@
 {
   "compilerOptions": {
-    "strict": true, "noEmit": true, "skipLibCheck": true,
-    "allowImportingTsExtensions": true, "module": "ESNext",
-    "moduleResolution": "Bundler", "target": "ES2023",
-    "jsx": "preserve", "jsxImportSource": "@opentui/solid"
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "target": "ES2023",
+    "jsx": "preserve",
+    "jsxImportSource": "@opentui/solid"
   },
-  "include": ["adapter.ts", "tui.tsx"]
+  "include": [
+    "*.ts",
+    "*.tsx",
+    "lib"
+  ]
 }
