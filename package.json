@@ -1,0 +1,11 @@
+{
+  "name": "opencode-personal-modelo-estable",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { "./tui": "./tui.tsx" },
+  "peerDependencies": {
+    "@opencode/plugin": "2.6.4",
+    "solid-js": "1.9.17"
+  }
+}
